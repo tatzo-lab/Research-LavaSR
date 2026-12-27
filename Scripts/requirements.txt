@@ -1,0 +1,16 @@
+torch==2.2.2
+torchaudio==2.2.2
+numpy==1.26.4
+librosa==0.11.0
+# librosa が使う llvmlite は、Intel Mac 向けのビルド済みファイルがあるバージョンに固定する
+llvmlite==0.43.0
+numba==0.60.0
+soundfile==0.14.0
+scipy==1.17.1
+onnxruntime==1.23.2
+pyarrow==19.0.1
+matplotlib==3.11.2
+pydantic==2.14.4
+# LavaSR が依存に指定するブランチと同じ書き方にする（実行時のコミットは 451e522）
+vocos @ git+https://github.com/langtech-bsc/vocos.git@matcha
+LavaSR @ git+https://github.com/ysharma3501/LavaSR.git@33ac040892519c1bb4aed7eb32e79af51cc29e2a
